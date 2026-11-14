@@ -21,7 +21,7 @@
 🖊️ Authors: Monika Singhal, Kyle Toth<br>
 📅 Published: 2025<br>
 📍 Presented at: TMS 2025<br>
-🔗 <a href="" target="_blank">Read the Paper: Coming Soon</a>
+🔗 <a href="https://certificates.tms.org/8a0117ef-8e50-497f-88f1-4267819e4e6a#acc.o1fxWptJ" target="_blank">Read the Paper: Coming Soon</a>
 </p>
 
 <p align="left">
@@ -29,7 +29,7 @@
 🖊️ Authors: Monika Singhal, Kyle Toth<br>
 📅 Published: 2025<br>
 📍 Presented at: AISTech 2025<br>
-🔗 <a href="https://www.aistech2025proceedings.org/Sites/AISTech2025/data/pdfs/102-10112-265.pdf" target="_blank">Read the Paper</a>
+🔗 <a href="https://imis.aist.org/ItemDetail?iProductCode=PR-389-002&Category=PAPER" target="_blank">Read the Paper</a>
 </p>
 
 ###
@@ -40,8 +40,6 @@
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
   <img width="12" />
