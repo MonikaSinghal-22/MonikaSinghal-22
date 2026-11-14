@@ -21,7 +21,7 @@
 🖊️ Authors: Monika Singhal, Kyle Toth<br>
 📅 Published: 2025<br>
 📍 Presented at: TMS 2025<br>
-🔗 <a href="https://certificates.tms.org/8a0117ef-8e50-497f-88f1-4267819e4e6a#acc.o1fxWptJ" target="_blank">Read the Paper: Coming Soon</a>
+🔗 <a href="https://certificates.tms.org/8a0117ef-8e50-497f-88f1-4267819e4e6a#acc.o1fxWptJ" target="_blank">Read the Paper</a>
 </p>
 
 <p align="left">
