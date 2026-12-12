@@ -21,7 +21,7 @@
 🖊️ Authors: Monika Singhal, Kyle Toth<br>
 📅 Published: 2025<br>
 📍 Presented at: TMS 2025<br>
-🔗 <a href="https://certificates.tms.org/8a0117ef-8e50-497f-88f1-4267819e4e6a#acc.o1fxWptJ" target="_blank">Read the Paper</a>
+🔗 <a href="https://link.springer.com/article/10.1007/s40192-026-00461-6" target="_blank">Read the Paper</a>
 </p>
 
 <p align="left">
@@ -29,7 +29,7 @@
 🖊️ Authors: Monika Singhal, Kyle Toth<br>
 📅 Published: 2025<br>
 📍 Presented at: AISTech 2025<br>
-🔗 <a href="https://imis.aist.org/ItemDetail?iProductCode=PR-389-002&Category=PAPER" target="_blank">Read the Paper</a>
+🔗 <a href="https://onepetro.org/aistaistech/proceedings-abstract/AISTECH25/AISTECH25/AIST-PR-389-002/804589" target="_blank">Read the Paper</a>
 </p>
 
 ###
